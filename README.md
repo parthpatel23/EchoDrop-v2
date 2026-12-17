@@ -205,14 +205,19 @@ http://localhost:4200
 
 ## 🖼 Screenshots
 
+> Captured from a local run with demo data.
+
 ### Login Page
-<img width="1919" height="967" alt="Login Screen" src="https://github.com/user-attachments/assets/c4af2700-c77a-469a-ba8e-f95516489f4c" />
+<img width="1600" alt="Login page" src="screenshots/login.png" />
 
 ### Dashboard
-<img width="1916" height="970" alt="Dashboard" src="https://github.com/user-attachments/assets/72fd0925-dc6b-45ee-b89c-dd381fddca4f" />
+<img width="1600" alt="Dashboard" src="screenshots/dashboard.png" />
 
 ### Schedule Message
-<img width="1919" height="972" alt="Schedule Message" src="https://github.com/user-attachments/assets/e0a51530-c9c3-4339-bbf2-73af0e39fc1b" />
+<img width="1600" alt="Schedule a message" src="screenshots/schedule.png" />
+
+### My Messages
+<img width="1600" alt="Scheduled messages list" src="screenshots/messages.png" />
 
 ---
 
